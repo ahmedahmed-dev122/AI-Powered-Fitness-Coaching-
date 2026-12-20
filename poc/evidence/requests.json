@@ -1,0 +1,107 @@
+{
+  "trial": "3f26e6da70eb47079da4ea02bdd1430e",
+  "requests": [
+    {
+      "method": "POST",
+      "path": "/sets",
+      "body": "{\"clip\":1,\"reps\":2}",
+      "bytes": 19
+    },
+    {
+      "method": "POST",
+      "path": "/sets",
+      "body": "{\"clip\":2,\"reps\":2}",
+      "bytes": 19
+    },
+    {
+      "method": "POST",
+      "path": "/sets",
+      "body": "{\"clip\":3,\"reps\":2}",
+      "bytes": 19
+    },
+    {
+      "method": "POST",
+      "path": "/sets",
+      "body": "{\"clip\":4,\"reps\":1}",
+      "bytes": 19
+    },
+    {
+      "method": "POST",
+      "path": "/sets",
+      "body": "{\"clip\":5,\"reps\":1}",
+      "bytes": 19
+    },
+    {
+      "method": "POST",
+      "path": "/sets",
+      "body": "{\"clip\":6,\"reps\":2}",
+      "bytes": 19
+    },
+    {
+      "method": "POST",
+      "path": "/sets",
+      "body": "{\"clip\":7,\"reps\":2}",
+      "bytes": 19
+    },
+    {
+      "method": "POST",
+      "path": "/sets",
+      "body": "{\"clip\":8,\"reps\":1}",
+      "bytes": 19
+    },
+    {
+      "method": "POST",
+      "path": "/sets",
+      "body": "{\"clip\":9,\"reps\":2}",
+      "bytes": 19
+    },
+    {
+      "method": "POST",
+      "path": "/sets",
+      "body": "{\"clip\":10,\"reps\":3}",
+      "bytes": 20
+    }
+  ],
+  "database_readback": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      9,
+      2
+    ],
+    [
+      10,
+      3
+    ]
+  ]
+}
